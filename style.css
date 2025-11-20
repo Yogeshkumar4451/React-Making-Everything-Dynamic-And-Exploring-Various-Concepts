@@ -91,12 +91,38 @@ body {
 
 .body-container {
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-     border: 10px solid #973207;
+  justify-content: flex-start;
+    align-items: center;
+  flex-wrap: nowrap;
+  border: 10px solid #973207;
   gap: 20px;
-   padding: 50px ;
+  padding: 50px;
 }
+
+.left-filter {
+  margin: 1px;
+  width: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.Filter-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: #8b3e10;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.Filter-btn:hover {
+  transform: scale(1.05);
+  background-color: #803100;
+}
+
 
 .resturant-container {
 
@@ -117,6 +143,12 @@ body {
   border-radius: 12px;
   padding: 13px;
   text-align: center;
+}
+.Avg-Rating {
+  margin: 10px 10px;
+  font-size: 1.2rem;   
+  font-weight: 700;     
+  color: #ff7300;      
 }
 
 .samosa-item {
