@@ -1,20 +1,27 @@
+
 {
   "devDependencies": {
+    
+    "@parcel/transformer-js": "^2.16.1",
     "eslint": "^9.39.1",
     "parcel": "^2.16.1"
+
   },
   "dependencies": {
+      "type": "module",
     "audit": "^0.0.6",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
     "fix": "^0.0.3",
+    "node-fetch": "^3.3.2",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
   "name": "new-site",
   "version": "1.0.0",
-  
   "scripts": {
-   "start": "parcel index.html",
-  "build": "parcel build index.html"
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
   },
   "keywords": [],
   "author": "",

@@ -1,11 +1,15 @@
-const CardItems = ({ name, img, price, desc, avgRating  }) => {
+const CardItems = ({ name, cloudinaryImageId, price, cuisines, avgRating }) => {
+const IMG_CDN_URL =
+    "https://media-assets.swiggy.com/swiggy/image/upload/";
+    
+  const imgUrl = IMG_CDN_URL + cloudinaryImageId;
   return (
     <div className="food-item">
-      <img className="kfc-item" alt="burger" src={img} />
+      <img className="kfc-item" alt={name} src={imgUrl} />
       <br />
       <h3 className="food-detail">{name}</h3>
       <br />
-      <p className="food-desc">{desc}</p>
+      <p className="food-desc">{cuisines.join(", ")}</p>
       <p className="Avg-Rating "> {avgRating}</p>
       <p className="food-price">{price}</p>
       <br />

@@ -1,36 +1,65 @@
-# React Using Hook UseState
+# Foodie Place - Dynamic React Food Listing Website
 
-This Project Demonstrates A Simple React Application Built Using The useState Hook To Manage Dynamic UI Changes. It Includes Interactive Components, Data Filtering, State Updates, And A Modular Code Structure For Better Readability And Maintainability.
+## Project Description
+This Project Demonstrates A Fully Functional And Dynamic Food Listing Website Built Using React. It Fetches Restaurant Data Directly From Swiggy API Using Fetch Calls. To Avoid CORS Issues During Development, The Chrome Extension **"CORS Unblock"** Was Used. The Website Is Designed To Be Interactive, User-Friendly, And Shows Dynamic UI Updates Based On User Actions.
 
 ## Features
+- **API Data Fetching:** Fetches Real-Time Restaurant Data From Swiggy API.
 
-- Dynamic Components Rendered Using Props  
-- State Management With The useState Hook  
-- Real-Time UI Updates Based On Data Changes  
-- Config-Driven UI Architecture  
-- Clean And Organized File Structure  
-- Beginner-Friendly Codebase For React Learners  
+- **Shimmer UI Loading Effect:** While Data Is Being Fetched, A Shimmer Effect Is Shown To Avoid Boring Blank Loading Screens.
 
-## Technologies Used
+- **Login/Logout Button:** Implemented Using `useState`. Clicking The Button Toggles The State Between Login And Logout, Re-Rendering The UI Dynamically.
 
-- React  
-- JavaScript  
-- JSX  
-- CSS  
-- VS Code  
-- Git And GitHub  
+- **Dynamic Search Bar:** Filters Restaurants Based On User Input. Stores Original API Data In Separate State To Allow Resetting Back To All Restaurants When Search Is Cleared.
 
-## How To Run
+- **Top Rated Filter Button:** Filters Restaurants With Average Rating Above 4 Using Mock Data.
 
-1. Clone The Repository  
-2. Install Dependencies Using `npm install`  
-3. Start The Development Server Using `npm start`  
-4. Open The App In Your Browser At `http://localhost:3000/`  
+- **Conditional Rendering:** Utilized To Show Loading Shimmer, Filtered Results, Or All Data Based On State.
 
-## Purpose
+- **Reusable Components:** Each Restaurant Card Is A Component That Can Be Easily Reused And Extended.
 
-This Repository Was Created To Practice Core React Concepts, Including State Handling, Component Structure, And UI Rendering Logic.
+## React Concepts Covered
+- Functional Components And JSX
 
-## Author
+- `useState` For State Management
 
-Created By Yogesh  
+- `useEffect` For Side Effects And API Calls
+
+- Conditional Rendering (`if-else` And Ternary Operator)
+
+- Dynamic Data Rendering With `.map()` Function
+
+- Component Reusability
+
+- Virtual DOM Understanding
+
+- State-Based UI Updates And Re-Rendering
+
+
+## Project Structure
+- `App.jsx` - Root Component Managing Header, Body, And Footer
+
+- `Header.jsx` - Contains Logo, Search Bar, Login/Logout Button, Navigation
+
+- `Body.jsx` - Fetches API Data, Handles Filtering, Search, And Conditional Rendering
+
+- `CardItems.jsx` - Displays Individual Restaurant Information
+
+- `ShimmerUI.jsx` - Shimmer Placeholder Component For Loading State
+
+- `MockData.js` - Mock Data For Initial Display And Testing
+
+## How It Works
+1. On Page Load, `Body` Component Calls Swiggy API To Fetch Restaurant Data.
+
+2. While Data Loads, `ShimmerUI` Cards Are Displayed As A Loading Placeholder.
+
+3. Once Data Is Fetched, It Is Stored In `DummyData` State And Shown On The UI.
+
+4. Search Input Filters The Original API Data Using `FilteredRestaurant` State, Showing Only Matching Restaurants.
+
+5. Clicking The Filter Button Shows Top Rated Restaurants Using Mock Data.
+
+6. Login Button Updates Its Text Dynamically Using `useState`, Demonstrating State-Based Re-Rendering.
+
+
